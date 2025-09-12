@@ -1,0 +1,49 @@
+run the server
+pnpm dev-server
+
+pnpm run dev
+
+pnpm add react-hook-form
+pnpm add @hookform/resolvers
+
+pnpm add @radix-ui/react-dialog
+pnpm add -D tw-animate-css   --plugin utilizado para os efeitos do radix
+ 
+pnpm add react-router
+
+pnpm add axios
+
+pnpm add @tanstack/react-query
+
+pnpm add nuqs
+
+pnpm add zod
+
+pnpm add sonner
+
+==========================================================
+---------------------Configurando Git-------------------------------------------
+git clone https://github.com/joaopaulordev/Prj-Daily-Diet-API.git
+git init
+git log
+git status
+git add .
+git commit -m "Implemented everything" --no-verify
+
+git branch -M main
+git remote add origin https://github.com/joaopaulordev/gallery-plus-flask-api.git
+git push -u origin main
+git push -f origin main
+git pull origin main
+---------
+git remote
+git remote rm origin
+git fetch origin main
+---------
+git config --global user.email "joaopaulo.dev@hotmail.com"
+git config --global user.name "João Paulo Rodrigues"
+
+git status
+git add .
+git commit -m "trying migrations"
+git push origin main

@@ -29,6 +29,3 @@ data/
 
 # Server build output
 server/dist/
-
-config-project.txt
-
