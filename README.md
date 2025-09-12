@@ -1,21 +1,6 @@
 # Gallery Plus
 
-## Getting started
+This is an application built in React.
 
-Run the install command
-
-```
-pnpm install
-```
-
-Then in a terminal run the backend server
-
-```
-pnpm dev-server
-```
-
-In another terminal run the frontend server
-
-```
-pnpm dev
-```
+Repository of the back-end application is below:
+- https://github.com/joaopaulordev/gallery-plus-flask-api

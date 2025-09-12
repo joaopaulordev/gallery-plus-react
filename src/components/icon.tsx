@@ -13,9 +13,7 @@ export const iconVariants = tv({
 	},
 });
 
-interface IconProps
-	extends React.ComponentProps<"svg">,
-		VariantProps<typeof iconVariants> {
+interface IconProps extends React.ComponentProps<"svg">, VariantProps<typeof iconVariants> {
 	svg: React.FC<React.ComponentProps<"svg">>;
 }
 
